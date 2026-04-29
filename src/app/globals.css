@@ -1,26 +1,37 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-bgDark: #0F0F10;
+  --color-inputBg: #2A2A2D;
+  --color-borderGray: #37373A;
+  --color-btnGray: #37373A;
+  --color-btnBlue: #21527B;
+  --color-btnBlueHover: #1A4161;
+  --color-textGray: #8A8A8E;
+  --color-placeholderGray: #8A8A8E;
+  --color-badge-active: #4A7B5B;
+  --color-badge-closed: #8A4A4A;
+  --color-badge-in-progress: #B68A36;
+  --color-badge-review: #6B4A8A;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* Base styles to replicate original HTML reset */
+@layer base {
+  body {
+    @apply bg-bgDark min-h-screen text-white font-sans;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Custom scrollbar for textarea */
+@layer utilities {
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 8px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: #4A4A4D;
+    border-radius: 10px;
+  }
 }
