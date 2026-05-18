@@ -1,0 +1,5 @@
+REQ-001 [GitHub Auth]: The application must allow users to authenticate using their GitHub account via OAuth or GitHub App integration.
+REQ-002 [Repository Access]: The application must be able to read contents from the user's private and public repositories.
+REQ-003 [Branch Creation]: The application must be able to create a new branch in the target repository to stage AI-generated code changes.
+REQ-004 [Code Commit]: The application must be able to commit AI-generated code changes to the newly created staging branch.
+REQ-005 [Pull Request/Merge Approval]: The application must present the changes to the user for review. Upon confirmation, the application must merge the staging branch into the production/main branch.
